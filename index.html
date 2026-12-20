@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Evolve RFI | Caleb Law – Growth design case study</title>
+<style>
+:root{--text:#24262b;--muted:#55565f;--accent:#82419a;--accent-dark:#692e82;--accent-light:#f4edf8;--border:#b7b6bd;--rule:#e7e4e9;--green:#244936;--green-bg:#edf5ed;--error:#a32838;--surface:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f3f5;color:var(--text);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.4}button,input,select{font:inherit}button{cursor:pointer}a{color:var(--accent-dark)}[hidden]{display:none!important}
+.shell{width:100%;max-width:440px;margin:auto;background:var(--surface);min-height:100vh;min-height:100dvh}
+header{display:flex;align-items:center;justify-content:space-between;padding:13px 20px;border-bottom:1px solid var(--rule);min-height:54px}.wordmark{font-size:25px;font-weight:750;letter-spacing:-1.5px;color:#253544}.header-note{font-size:12px;color:var(--muted);font-weight:600}
+main{padding:23px 20px 30px}.intro h1{font-size:30px;line-height:1.14;letter-spacing:-.8px;margin:0 0 8px;font-weight:750}.intro p{margin:0 0 10px;color:var(--muted);font-size:15px;line-height:1.45}.proof{color:var(--muted);margin:0 0 21px;font-size:14px;line-height:1.4}.proof strong{color:var(--text);font-weight:750}
+fieldset{padding:0;margin:0;border:0;min-width:0}legend{padding:0;color:var(--text);font-weight:700;font-size:14px;margin-bottom:8px}.intent{margin-bottom:23px}.segmented{display:grid;grid-template-columns:1fr 1fr 1.12fr;border:1px solid var(--border);border-radius:9px;padding:3px;gap:2px;background:#faf9fb}.segmented label{position:relative;min-width:0}.segmented input,.choices input{position:absolute;opacity:0;width:1px;height:1px}.segmented span{display:flex;min-height:48px;align-items:center;justify-content:center;text-align:center;font-weight:650;font-size:13px;line-height:1.2;padding:5px 3px;border:1.5px solid transparent;border-radius:6px;cursor:pointer}.segmented input:checked+span{border-color:var(--accent);background:var(--accent-light);color:var(--accent-dark)}.segmented input:focus-visible+span,.choices input:focus-visible+span{outline:3px solid #38204b;outline-offset:2px}
+.section{border-top:1px solid var(--rule);padding:19px 0 20px}.section h2{font-size:20px;letter-spacing:-.35px;line-height:1.2;margin:0 0 14px;font-weight:750}.section-intro{font-size:14px;color:var(--muted);margin:-6px 0 15px;line-height:1.45}.section-intro strong{color:var(--text);font-weight:700}.privacy-link{color:var(--accent-dark);font-weight:600;text-underline-offset:3px;display:inline-block;margin-top:5px;min-height:24px;line-height:24px}.fields{display:grid;gap:15px}.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.field{min-width:0}.field label{font-size:14px;line-height:1.3;font-weight:650;display:block;margin:0 0 6px}.required{font-weight:400;color:var(--muted)}input:not([type=radio]),select{width:100%;min-width:0;border:1px solid var(--border);border-radius:6px;background:#fff;color:var(--text);padding:11px 12px;height:48px;font-size:16px;line-height:1.35}select{appearance:none;-webkit-appearance:none;padding:0 32px 0 12px;line-height:normal;display:block}.select-control{position:relative;min-width:0}.select-control::after{content:"";position:absolute;right:14px;top:50%;width:7px;height:7px;border-right:1.8px solid var(--muted);border-bottom:1.8px solid var(--muted);transform:translateY(-65%) rotate(45deg);pointer-events:none}.select-control:has(select:focus)::after{border-color:var(--accent-dark)}select:invalid{color:var(--muted)}input::placeholder{color:#73747a;opacity:1}input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}input[aria-invalid=true],select[aria-invalid=true]{border:2px solid var(--error)}.hint,.error{display:block;font-size:13px;line-height:1.4;margin:5px 0 0;color:var(--muted)}.error{color:var(--error);font-weight:600}.error-summary{background:#fff0f0;border-left:3px solid var(--error);padding:10px 12px;color:var(--error);font-size:14px;margin-bottom:14px;border-radius:4px}.choices{display:flex;gap:8px}.choices label{position:relative;flex:1}.choices span{min-height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);border-radius:6px;font-size:14px;font-weight:600;cursor:pointer}.choices input:checked+span{color:var(--accent-dark);border:2px solid var(--accent);background:var(--accent-light)}.optional{font-weight:400;color:var(--muted);font-size:13px}.cta{border:0;border-radius:7px;background:var(--accent);color:white;min-height:50px;width:100%;padding:12px;font-weight:750;font-size:16px}.cta:hover{background:var(--accent-dark)}.cta:focus-visible,.secondary:focus-visible{outline:3px solid #38204b;outline-offset:3px}.footnote{font-size:12px;color:var(--muted);line-height:1.45;text-align:center;margin:10px 2px 0}.next{font-size:13px;line-height:1.4;color:var(--muted);margin:0 0 14px}.success{padding:36px 0}.success h1{font-size:30px;line-height:1.15;letter-spacing:-.6px}.success-tag{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:var(--green-bg);color:var(--green);font-size:28px;font-weight:bold}.summary{padding:15px;background:#f7f6f8;border-radius:8px;margin:20px 0}.summary p{margin:0 0 7px;font-size:14px}.summary p:last-child{margin:0}.secondary{width:100%;min-height:48px;padding:10px;border:1px solid var(--accent);background:white;color:var(--accent-dark);border-radius:6px;font-weight:700}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:350px){main{padding:20px 16px}header{padding-inline:16px}.intro h1{font-size:27px}.segmented span{font-size:12px}.row{gap:8px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Case study navigation lives outside the owner experience. */
+body{background:#eeedf1}.review{max-width:440px;margin:auto;background:#252332;color:#fff}.review-top{padding:13px 16px 4px;display:flex;justify-content:space-between;align-items:center;gap:12px}.review-top strong{font-size:15px}.review-top span{font-size:12px;color:#d7d3e2}.review-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding:5px 9px 8px}.review-nav button{min-height:44px;background:transparent;color:#e0dce9;border:0;border-radius:6px;font-weight:650;font-size:12px;padding:4px 2px}.review-nav button[aria-pressed=true]{background:#fff;color:#252332}.review-nav button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.review-panel{max-width:440px;margin:auto;min-height:calc(100vh - 98px);background:white}.overview{padding:25px 20px 30px}.overview h1{font-size:30px;letter-spacing:-.8px;line-height:1.15;margin:0 0 9px}.overview .lede{color:var(--muted);font-size:15px;margin:0 0 19px}.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:16px 0}.metric{border:1px solid var(--rule);border-radius:8px;min-width:0;padding:10px 8px;display:flex;flex-direction:column;gap:4px}.metric b{color:var(--accent-dark);font-size:25px;letter-spacing:-.6px;line-height:1.2}.metric span{font-size:12px;line-height:1.3;color:var(--muted)}.overview h2{font-size:19px;letter-spacing:-.3px;margin:24px 0 10px}.overview h3{font-size:16px;margin:0 0 4px}.overview p{line-height:1.45}.experiment-card{display:block;text-align:left;width:100%;padding:14px;border:1px solid var(--border);border-radius:9px;background:white;color:var(--text);margin-bottom:9px}.experiment-card:hover{border-color:var(--accent);background:#fcf9fd}.experiment-card:focus-visible,.resource:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.experiment-card p{font-size:13px;color:var(--muted);margin:0 0 8px}.experiment-card .target{font-size:13px;font-weight:700;color:var(--accent-dark)}.experiment-card .card-action{display:block;font-size:13px;font-weight:700;margin-top:9px}.measure-list{margin:0;display:grid;gap:9px}.measure-list div{display:grid;grid-template-columns:90px 1fr;gap:8px;font-size:14px}.measure-list dt{font-weight:700}.measure-list dd{margin:0;color:var(--muted)}.resources{display:grid;gap:8px}.resource{display:flex;min-height:44px;align-items:center;padding:10px 12px;border:1px solid var(--rule);border-radius:7px;text-decoration:none;font-weight:650;font-size:14px}.resource.placeholder{color:var(--muted);background:#f7f6f8}.experiment-view{background:#fff;min-height:calc(100vh - 98px)}.experiment-info{background:#f5f2f8;padding:14px 20px;border-bottom:1px solid var(--rule)}.experiment-info strong{font-size:14px}.experiment-info p{font-size:13px;color:var(--muted);margin:4px 0 0}.experiment-body{padding:24px 20px 28px}.experiment-body h1{font-size:25px;line-height:1.2;letter-spacing:-.5px;margin:0 0 12px}.experiment-body .section-intro{margin:0 0 20px}.experiment-body .cta{margin-top:20px}.stage-note{font-size:13px;color:var(--muted);font-weight:700;margin-bottom:15px}.demo-result{padding:12px;background:var(--green-bg);color:var(--green);border-radius:6px;font-size:14px;margin-top:16px}.experiment-body .field .privacy-link{line-height:24px}.new-flow .intro h1{font-size:29px}.new-flow .intro h1 strong{color:var(--accent-dark)}.new-flow .intro p{margin-bottom:21px}.owner-view{min-height:calc(100vh - 98px)}
+@media(max-width:350px){.review-top{padding-inline:12px}.overview,.experiment-body{padding-inline:16px}.metric b{font-size:22px}.review-nav button{font-size:11px}.new-flow .intro h1{font-size:27px}}
+</style>
+</head>
+<body>
+<div class="review">
+ <div class="review-top"><strong>Evolve · RFI case study</strong><span>Caleb Law</span></div>
+ <nav class="review-nav" aria-label="Case study concepts">
+  <button type="button" data-view="overview" aria-pressed="true">Overview</button>
+  <button type="button" data-view="address-test" aria-pressed="false">Test 1</button>
+  <button type="button" data-view="contact-test" aria-pressed="false">Test 2</button>
+  <button type="button" data-view="new-flow" aria-pressed="false">New flow</button>
+ </nav>
+</div>
+<div id="overview" class="review-panel overview" data-panel>
+ <h1 tabindex="-1">Help more owners get started.</h1>
+ <p class="lede">Improve owner RFI completion while preserving the quality of leads sent to sales.</p>
+ <div class="metric-grid" aria-label="Provided baseline metrics">
+  <div class="metric"><b>~33%</b><span>RFI completion</span></div>
+  <div class="metric"><b>30%</b><span>Address drop-off</span></div>
+  <div class="metric"><b>35%</b><span>Contact drop-off</span></div>
+ </div>
+ <h2>Explore the concepts</h2>
+ <button class="experiment-card" type="button" data-view="address-test"><h3>Test 1 · Address confidence</h3><p>Explain why the address matters before asking for it. Keep the current step structure.</p><span class="target">Hypothesis: 30% → 25% drop-off</span><span class="card-action">Explore experiment</span></button>
+ <button class="experiment-card" type="button" data-view="contact-test"><h3>Test 2 · Contact confidence</h3><p>Make the contact form feel shorter and explain how the team will follow up.</p><span class="target">Hypothesis: 35% → 30% drop-off</span><span class="card-action">Explore experiment</span></button>
+ <button class="experiment-card" type="button" data-view="new-flow"><h3>New flow · Consolidated RFI</h3><p>One adaptive form for buyers, single-property and multi-property owners. Show the full commitment upfront.</p><span class="target">Hypothesis: more starts become qualified leads</span><span class="card-action">Explore prototype</span></button>
+ <h2>Why this direction</h2><p class="lede">Start with the two biggest drop-off points, test low-effort improvements, then evaluate a more relevant owner experience.</p>
+ <h2>How I'd measure success</h2>
+ <dl class="measure-list">
+  <div><dt>Primary</dt><dd>RFI completion and qualified leads per 100 starts.</dd></div>
+  <div><dt>Leading</dt><dd>Address and contact drop-off, field errors, mobile completion.</dd></div>
+  <div><dt>Guardrails</dt><dd>Sales qualification rate, valid contact information, property eligibility and sales workload.</dd></div>
+ </dl>
+ <p class="hint">Targets are proposed experiments, not measured outcomes. Compare by owner type, device and acquisition channel.</p>
+ <h2>Behind the work</h2>
+ <div class="resources">
+  <a class="resource" href="https://www.figma.com/board/Bdkx1BQlcAscsKfU4SUfdY/Alkami-Whiteboard-Session?node-id=17-283" target="_blank" rel="noopener noreferrer">FigJam discovery and exploration</a>
+  <span class="resource placeholder">Video walkthrough · coming soon</span>
+  <a class="resource" href="https://github.com/claw154/Evolve_CaseStudy_CalebLaw" target="_blank" rel="noopener noreferrer">GitHub source code</a>
+ </div>
+</div>
+<section id="address-test" class="review-panel experiment-view" data-panel hidden>
+ <div class="experiment-info"><strong>Test 1 · Address confidence</strong><p>Isolated copy and validation experiment. Target: 30% → 25% address drop-off.</p></div>
+ <header><span class="wordmark" aria-label="Evolve">evolve</span><span class="header-note">For property owners</span></header>
+ <div class="experiment-body">
+  <p class="stage-note">Your property</p>
+  <h1 tabindex="-1">Where is your property located?</h1>
+  <p class="section-intro"><strong>Get a more accurate earnings estimate.</strong> Your address helps us look up your property and understand its rental potential.</p>
+  <form id="address-experiment" novalidate>
+   <div class="field"><label for="test-address">Property address <span class="required">*</span></label><input id="test-address" name="propertyAddress" autocomplete="street-address" placeholder="Enter your property address" required aria-describedby="test-address-hint"><p id="test-address-hint" class="hint">We'll use this address to help estimate what your property could earn.</p><p class="error" id="test-address-error" hidden>Enter a full address so we can provide a more accurate estimate.</p></div>
+   <button type="submit" class="cta">Next</button>
+   <p class="demo-result" id="address-result" role="status" hidden>Address accepted. This is the end of the isolated test screen.</p>
+   <p class="footnote">Prototype only. No information is sent.</p>
+  </form>
+ </div>
+</section>
+<section id="contact-test" class="review-panel experiment-view" data-panel hidden>
+ <div class="experiment-info"><strong>Test 2 · Contact confidence</strong><p>Isolated layout and reassurance experiment. Target: 35% → 30% contact drop-off.</p></div>
+ <header><span class="wordmark" aria-label="Evolve">evolve</span><span class="header-note">For property owners</span></header>
+ <div class="experiment-body">
+  <p class="stage-note">Let's connect</p>
+  <h1 tabindex="-1">Let's talk about your property</h1>
+  <p class="section-intro"><strong>We'll use your contact details to follow up about your estimate.</strong><br><a class="privacy-link" href="https://evolve.com/privacy" target="_blank" rel="noopener noreferrer">How we protect your information</a></p>
+  <form id="contact-experiment" novalidate>
+   <div class="fields">
+    <div class="row"><div class="field"><label for="test-first">First name <span class="required">*</span></label><input id="test-first" name="first" autocomplete="given-name" placeholder="First name" required><p class="error" id="test-first-error" hidden>Enter your first name.</p></div><div class="field"><label for="test-last">Last name <span class="required">*</span></label><input id="test-last" name="last" autocomplete="family-name" placeholder="Last name" required><p class="error" id="test-last-error" hidden>Enter your last name.</p></div></div>
+    <div class="field"><label for="test-email">Email address <span class="required">*</span></label><input id="test-email" name="email" autocomplete="email" type="email" placeholder="you@example.com" required><p class="error" id="test-email-error" hidden>Enter a valid email address.</p></div>
+    <div class="field"><label for="test-phone">Phone number <span class="required">*</span></label><input id="test-phone" name="phone" autocomplete="tel" type="tel" placeholder="(555) 123-4567" required><p class="error" id="test-phone-error" hidden>Enter a valid phone number.</p></div>
+    <fieldset><legend>Preferred contact method <span class="optional">(optional)</span></legend><div class="choices"><label><input type="radio" name="test-preference" value="email"><span>Email</span></label><label><input type="radio" name="test-preference" value="phone"><span>Phone</span></label></div></fieldset>
+   </div>
+   <button class="cta" type="submit">Request my estimate</button>
+   <p class="demo-result" id="contact-result" role="status" hidden>Request complete. No contact details were sent.</p>
+   <p class="footnote">Prototype only. No information is sent.</p>
+  </form>
+ </div>
+</section>
+<div id="new-flow" class="shell owner-view new-flow" data-panel hidden>
+<header><span class="wordmark" aria-label="Evolve">evolve</span><span class="header-note">For property owners</span></header>
+<main>
+<div id="form-view">
+<div class="intro">
+<h1 tabindex="-1">Evolve owners earn <strong>18% more revenue</strong> than the market average.</h1>
+<p>Tell us a little about your property and see what you could earn with Evolve.</p>
+</div>
+<form id="rfi" novalidate>
+<fieldset class="intent">
+<legend>Which best describes you?</legend>
+<div class="segmented">
+<label><input name="intent" type="radio" value="buy"><span>Looking<br>to buy</span></label>
+<label><input name="intent" type="radio" value="one" checked><span>Own one<br>property</span></label>
+<label><input name="intent" type="radio" value="multiple"><span>Own multiple<br>properties</span></label>
+</div>
+</fieldset>
+<div id="error-summary" class="error-summary" role="alert" hidden>Please check the highlighted fields below.</div>
+<section class="section" aria-labelledby="property-heading">
+<h2 id="property-heading">Your property</h2>
+<div class="fields">
+<div id="count-field" class="field" hidden><label for="count">Number of properties <span class="required">*</span></label><select id="count" name="count" required disabled><option value="">Select number</option><option>2–5</option><option>6–10</option><option>11–25</option><option>26+</option></select><p class="hint" id="count-hint">Start with one property. We can discuss your wider portfolio when we connect.</p></div>
+<div id="address-field" class="field"><label for="address" id="address-label">Property address <span class="required">*</span></label><input id="address" name="address" autocomplete="street-address" placeholder="Enter full property address" required aria-describedby="address-hint"><p class="hint" id="address-hint">We use your address to look up your property and provide a more accurate earnings estimate.</p></div>
+<div id="market-field" class="field" hidden><label for="market">Target market or ZIP code <span class="required">*</span></label><input id="market" name="market" placeholder="e.g. Denver, CO or 80202" required disabled aria-describedby="market-hint"><p class="hint" id="market-hint">Don't have a property yet? A location helps us understand where you're looking.</p></div>
+<div class="row">
+<div class="field"><label for="type">Property type <span class="required">*</span></label><select id="type" name="type" required><option value="">Select type</option><option value="Whole home or condo">Home or condo</option><option>Private room</option><option>Timeshare</option><option>Other</option></select></div>
+<div class="field"><label for="bedrooms">Bedrooms <span class="required">*</span></label><select id="bedrooms" name="bedrooms" required><option value="">Select count</option><option value="0">Studio</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+</div>
+<div id="private-field" class="field" hidden><label for="private">Private room amenities <span class="required">*</span></label><select id="private" name="private" required disabled><option value="">Select amenities</option><option>Private entrance, bathroom and kitchen</option><option>Some shared amenities</option><option>Not sure</option></select><p class="hint" id="private-hint">This helps us understand which rental options may be available.</p></div>
+</div>
+</section>
+<section class="section" aria-labelledby="goals-heading">
+<h2 id="goals-heading">Your rental goals</h2>
+<div class="fields">
+<div class="row">
+<div class="field" id="renting-field"><label for="renting">Currently renting? <span class="required">*</span></label><select id="renting" name="renting" required><option value="">Select option</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="furnished">Furnished? <span class="required">*</span></label><select id="furnished" name="furnished" required><option value="">Select option</option><option>Furnished</option><option>Unfurnished</option></select></div>
+</div>
+<div class="field" id="purchase-field" hidden><label for="purchase">Where are you in the buying process? <span class="required">*</span></label><select id="purchase" name="purchase" required disabled><option value="">Select stage</option><option>Researching locations</option><option>Selected a location</option><option>Submitting offers</option><option>Under contract</option></select></div>
+<div class="field"><label for="start">When would you like to start? <span class="required">*</span></label><select id="start" name="start" required><option value="">Select timeframe</option><option>As soon as possible</option><option>Within 90 days</option><option>Within 6 months</option><option>No firm timeframe</option></select></div>
+</div>
+</section>
+<section class="section" aria-labelledby="contact-heading" aria-describedby="contact-reassurance">
+<h2 id="contact-heading">Let's connect</h2>
+<p id="contact-reassurance" class="section-intro"><strong id="contact-promise">We’ll use your contact details to follow up about your estimate.</strong><br><a class="privacy-link" href="https://evolve.com/privacy" target="_blank" rel="noopener noreferrer">How we protect your information</a></p>
+<div class="fields">
+<div class="row">
+<div class="field"><label for="first">First name <span class="required">*</span></label><input id="first" name="first" autocomplete="given-name" placeholder="First name" required></div>
+<div class="field"><label for="last">Last name <span class="required">*</span></label><input id="last" name="last" autocomplete="family-name" placeholder="Last name" required></div>
+</div>
+<div class="field"><label for="email">Email address <span class="required">*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+<div class="field"><label for="phone">Phone number <span class="required">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567" required></div>
+<fieldset><legend>Preferred contact method <span class="optional">(optional)</span></legend><div class="choices"><label><input type="radio" name="preference" value="email"><span>Email</span></label><label><input type="radio" name="preference" value="phone"><span>Phone</span></label></div></fieldset>
+</div>
+</section>
+
+<button class="cta" id="submit" type="submit">Request my estimate</button>
+<p class="footnote">Prototype only. Your information stays on this page and is not sent to Evolve.</p>
+</form>
+</div>
+<section id="success" class="success" hidden aria-labelledby="success-title">
+<div class="success-tag" aria-hidden="true">✓</div>
+<h1 id="success-title" tabindex="-1">Thanks! You're one step closer.</h1>
+<p id="success-copy">Your request is ready for review. An Evolve team member could help you understand your property's earning potential.</p>
+<div class="summary"><p><strong>Property details</strong></p><p id="summary-intent"></p><p id="summary-location"></p><p id="summary-preference"></p></div>
+<p class="hint">This is a simulated completion. No information was sent.</p>
+<button class="secondary" id="restart" type="button">Start over</button>
+</section>
+</main>
+</div>
+<script>
+const form=document.querySelector('#rfi'),$=id=>document.getElementById(id);
+form.querySelectorAll('select').forEach(select=>{const wrapper=document.createElement('div');wrapper.className='select-control';select.before(wrapper);wrapper.appendChild(select)});
+const fields=['address','market','count','type','bedrooms','private','renting','furnished','purchase','start','first','last','email','phone'];
+const messages={address:'Enter a full property address so we can estimate earnings more accurately.',market:'Enter a ZIP code or target market to help us understand where you are looking.',count:'Select your portfolio size.',type:'Select a property type so we can check eligibility.',bedrooms:'Select a bedroom count to help estimate rental potential.',private:'Select the amenities available.',renting:'Tell us whether you currently rent the property.',furnished:'Let us know whether the property is furnished.',purchase:'Select your current buying stage.',start:'Select a timeframe, even if you are still exploring.',first:'Enter your first name.',last:'Enter your last name.',email:'Enter a valid email address so we can follow up.',phone:'Enter a valid phone number so we can contact you.'};
+function clearError(el){el.removeAttribute('aria-invalid');const error=$(el.id+'-error');if(error)error.remove();const hint=$(el.id+'-hint');if(hint)el.setAttribute('aria-describedby',hint.id);else el.removeAttribute('aria-describedby')}
+function showError(el){clearError(el);el.setAttribute('aria-invalid','true');const msg=document.createElement('p');msg.id=el.id+'-error';msg.className='error';msg.textContent=messages[el.id]||'Please complete this field.';el.closest('.field').appendChild(msg);const hint=$(el.id+'-hint');el.setAttribute('aria-describedby',[hint?.id,msg.id].filter(Boolean).join(' '))}
+function isValid(el){if(el.disabled)return true;if(!el.value.trim()||!el.validity.valid)return false;if(el.id==='phone')return /^\+?[\d\s().-]+$/.test(el.value)&&el.value.replace(/\D/g,'').length>=10&&el.value.replace(/\D/g,'').length<=15;if(el.id==='address')return el.value.trim().length>=6&&/\d/.test(el.value)&&/[a-zA-Z]/.test(el.value);if(el.id==='market')return el.value.trim().length>=3;return true}
+function toggle(id,active){const container=$(id+'-field'),el=$(id);container.hidden=!active;el.disabled=!active;if(!active)clearError(el)}
+function intent(){return form.elements.intent.value}
+function updatePrivate(){toggle('private',$('type').value==='Private room'&&intent()!=='buy')}
+function setUnknown(el,enabled){const existing=el.querySelector('[data-unknown]');if(enabled&&!existing){const o=new Option('Not sure yet','Not sure yet');o.dataset.unknown='true';el.add(o)}else if(!enabled&&existing){if(el.value===existing.value)el.value='';existing.remove()}}
+function adapt(){const v=intent(),buyer=v==='buy',multiple=v==='multiple';toggle('address',!buyer);toggle('market',buyer);toggle('count',multiple);toggle('renting',!buyer);toggle('purchase',buyer);$('property-heading').textContent=buyer?'Your future property':multiple?'Your portfolio':'Your property';$('address-label').innerHTML=(multiple?'Primary property address':'Property address')+' <span class="required">*</span>';$('address-hint').textContent=multiple?'We use this address to look up one property and provide a more accurate estimate.':'We use your address to look up your property and provide a more accurate earnings estimate.';setUnknown($('type'),buyer);setUnknown($('bedrooms'),buyer);setUnknown($('furnished'),buyer);$('contact-promise').textContent=buyer?'We’ll use your contact details to follow up about your rental goals.':multiple?'We’ll use your contact details to follow up about your portfolio.':'We’ll use your contact details to follow up about your estimate.';$('submit').textContent=buyer?'Explore my options':multiple?'Request a portfolio consultation':'Request my estimate';updatePrivate();$('error-summary').hidden=true}
+form.querySelectorAll('input[name="intent"]').forEach(el=>el.addEventListener('change',adapt));$('type').addEventListener('change',updatePrivate);
+fields.forEach(id=>{const el=$(id);el.addEventListener('blur',()=>{if(el.value.trim()&&!isValid(el))showError(el)});['input','change'].forEach(event=>el.addEventListener(event,()=>{if(el.hasAttribute('aria-invalid')&&isValid(el))clearError(el)}))});
+form.addEventListener('submit',event=>{event.preventDefault();const invalid=fields.map($).filter(el=>!isValid(el));fields.map($).filter(el=>isValid(el)).forEach(clearError);if(invalid.length){invalid.forEach(showError);$('error-summary').hidden=false;invalid[0].focus();invalid[0].scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
+$('error-summary').hidden=true;const v=intent();$('summary-intent').textContent=v==='buy'?'Looking to buy':v==='multiple'?'Own multiple properties · '+$('count').value:'Own one property';$('summary-location').textContent=v==='buy'?$('market').value:$('address').value;$('summary-preference').textContent='Preferred follow-up: '+(form.elements.preference.value||'No preference');$('success-copy').textContent=v==='buy'?'Your request is ready for review. An Evolve team member could help you explore a potential market and what to consider before you buy.':v==='multiple'?'Your request is ready for review. An Evolve team member could help you explore management options for your portfolio.':'Your request is ready for review. An Evolve team member could help you understand your property’s earning potential.';$('form-view').hidden=true;$('success').hidden=false;window.scrollTo(0,0);$('success-title').focus()});
+$('restart').addEventListener('click',()=>{form.reset();fields.map($).forEach(clearError);adapt();$('success').hidden=true;$('form-view').hidden=false;window.scrollTo(0,0);form.querySelector('input[name="intent"]:checked').focus()});adapt();
+
+// Reviewer navigation, independent of the owner form.
+function showView(view,focus=true){
+ const target=document.getElementById(view);
+ if(!target||!target.hasAttribute('data-panel'))return;
+ document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p!==target);
+ document.querySelectorAll('.review-nav [data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+ window.scrollTo({top:0,behavior:'instant'});
+ if(focus) target.querySelector('h1:not([hidden])')?.focus({preventScroll:true});
+}
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+function setupExperiment(formId,resultId,validate){
+ const demo=document.getElementById(formId),result=document.getElementById(resultId);
+ const inputs=[...demo.querySelectorAll('input[required]')];
+ function setError(input,invalid){
+  const error=document.getElementById(input.id+'-error');
+  error.hidden=!invalid;
+  if(invalid){input.setAttribute('aria-invalid','true');const hint=document.getElementById(input.id+'-hint');input.setAttribute('aria-describedby',[hint?.id,error.id].filter(Boolean).join(' '));}
+  else{input.removeAttribute('aria-invalid');const hint=document.getElementById(input.id+'-hint');if(hint)input.setAttribute('aria-describedby',hint.id);else input.removeAttribute('aria-describedby');}
+ }
+ inputs.forEach(input=>input.addEventListener('input',()=>{result.hidden=true;if(input.hasAttribute('aria-invalid')&&validate(input))setError(input,false)}));
+ demo.addEventListener('submit',e=>{e.preventDefault();const invalid=inputs.filter(input=>!validate(input));inputs.forEach(input=>setError(input,invalid.includes(input)));result.hidden=!!invalid.length;if(invalid.length)invalid[0].focus();else result.scrollIntoView({block:'nearest'});});
+}
+setupExperiment('address-experiment','address-result',input=>input.value.trim().length>=6&&/\d/.test(input.value)&&/[a-zA-Z]/.test(input.value));
+setupExperiment('contact-experiment','contact-result',input=>!!input.value.trim()&&input.validity.valid&&(input.type!=='tel'||(/^\+?[\d\s().-]+$/.test(input.value)&&input.value.replace(/\D/g,'').length>=10&&input.value.replace(/\D/g,'').length<=15)));
+</script>
+</body>
+</html>
