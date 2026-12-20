@@ -77,6 +77,33 @@ a.resource:hover{background:#f6f6f4}
 .resource:last-child{border-bottom:0}
 .review{background:#e7e7e4;border-bottom-color:#d0d0cc}
 @media(max-width:350px){.metric-grid{padding-inline:9px;gap:5px}.metric b{font-size:21px}.metric+.metric{padding-left:7px}}
+
+/* Responsive presentation only. Owner experiences retain their 440px maximum. */
+.review,.overview{max-width:900px}
+@media(min-width:600px){
+ .review-top{padding:16px 32px 12px}
+ .review-nav{padding:0 32px 14px;gap:8px}
+ .review-nav button{font-size:14px}
+ .overview{padding:34px 32px 40px}
+ .overview h1{font-size:36px}
+ .overview .lede{font-size:15px}
+ .metric-grid{padding:19px 16px;gap:18px}
+ .metric b{font-size:32px}
+ .metric span{font-size:13px}
+ .metric+.metric{padding-left:18px}
+ .overview h2{font-size:20px}
+ .overview h3{font-size:16px}
+ .experiment-card p,.measure-list div,.resource{font-size:14px}
+}
+@media(min-width:760px){
+ .overview{padding:38px 40px 44px}
+ .review-top,.review-nav{padding-inline:40px}
+ .overview-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+ .overview-columns section>h2:first-child{margin-top:0}
+ .rationale-column{border-left:1px solid #dadad5;padding-left:28px}
+ .resources{display:flex;flex-wrap:wrap;gap:8px 24px}
+ .resource{border-bottom:0}
+}
 </style>
 </head>
 <body>
@@ -97,11 +124,15 @@ a.resource:hover{background:#f6f6f4}
   <div class="metric"><b>30%</b><span>Address drop-off</span></div>
   <div class="metric"><b>35%</b><span>Contact drop-off</span></div>
  </div>
- <h2>Explore the concepts</h2>
+ <div class="overview-columns">
+ <section class="concepts-column" aria-labelledby="concepts-title">
+ <h2 id="concepts-title">Explore the concepts</h2>
  <button class="experiment-card" type="button" data-view="address-test"><h3>Test 1 · Address confidence</h3><p>Explain why the address matters before asking for it. Keep the current step structure.</p><span class="target">Hypothesis: 30% → 25% drop-off</span><span class="card-action">Explore experiment</span></button>
  <button class="experiment-card" type="button" data-view="contact-test"><h3>Test 2 · Contact confidence</h3><p>Make the contact form feel shorter and explain how the team will follow up.</p><span class="target">Hypothesis: 35% → 30% drop-off</span><span class="card-action">Explore experiment</span></button>
  <button class="experiment-card" type="button" data-view="new-flow"><h3>New flow · Consolidated RFI</h3><p>One adaptive form for buyers, single-property and multi-property owners. Show the full commitment upfront.</p><span class="target">Hypothesis: more starts become qualified leads</span><span class="card-action">Explore prototype</span></button>
- <h2>Why this direction</h2><p class="lede">Start with the two biggest drop-off points, test low-effort improvements, then evaluate a more relevant owner experience.</p>
+ </section>
+ <section class="rationale-column" aria-labelledby="rationale-title">
+ <h2 id="rationale-title">Why this direction</h2><p class="lede">Start with the two biggest drop-off points, test low-effort improvements, then evaluate a more relevant owner experience.</p>
  <h2>How I'd measure success</h2>
  <dl class="measure-list">
   <div><dt>Primary</dt><dd>RFI completion and qualified leads per 100 starts.</dd></div>
@@ -109,6 +140,8 @@ a.resource:hover{background:#f6f6f4}
   <div><dt>Guardrails</dt><dd>Sales qualification rate, valid contact information, property eligibility and sales workload.</dd></div>
  </dl>
  <p class="hint">Targets are proposed experiments, not measured outcomes. Compare by owner type, device and acquisition channel.</p>
+ </section>
+ </div>
  <h2>Behind the work</h2>
  <div class="resources">
   <a class="resource" href="https://www.figma.com/board/Bdkx1BQlcAscsKfU4SUfdY/Alkami-Whiteboard-Session?node-id=17-283" target="_blank" rel="noopener noreferrer">FigJam discovery and exploration</a>
