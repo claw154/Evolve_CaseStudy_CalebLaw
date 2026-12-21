@@ -107,9 +107,8 @@ a.resource:hover{background:#f6f6f4}
 
 /* Desktop-only presentation canvas: keep the owner UI itself light and mobile-sized. */
 @media(min-width:600px){
- body:has(.review-nav button:not([data-view="overview"])[aria-pressed="true"]){background:#292b30}
- body:has(.review-nav button:not([data-view="overview"])[aria-pressed="true"]) .review-panel:not(.overview),
- body:has(.review-nav button:not([data-view="overview"])[aria-pressed="true"]) .owner-view{
+ body{background:#292b30}
+ .review-panel,.owner-view{
   margin:20px auto 24px;
   min-height:calc(100vh - 150px);
   min-height:calc(100dvh - 150px);
